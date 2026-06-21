@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mind On — Tư Duy Đột Phá | Buổi Zoom Miễn Phí 23/06/2026</title>
+<meta name="description" content="Buổi Zoom miễn phí Tư Duy Đột Phá cùng Đỗ Văn Cường — NLP Trainer / Master Coach. Lãnh đạo bản thân trước khi dẫn dắt người khác. 19h30–21h30, Thứ Ba 23/06/2026." />
+<meta name="theme-color" content="#0A0E17" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: { 950: '#0A0E17', 900: '#0D1220', 800: '#11162A', 700: '#1A2238', 600: '#2A3350' },
+          gold: { 300: '#E8CE8E', 400: '#E0B85C', 500: '#C9A24B', 600: '#A9813A', 700: '#8A6A2A' },
+          cream: { 100: '#F4EFE6', 200: '#E7DFD0' }
+        },
+        fontFamily: {
+          display: ['"Playfair Display"', 'serif'],
+          body: ['Inter', 'sans-serif']
+        }
+      }
+    }
+  }
+</script>
+
+<style type="text/tailwindcss">
+  @layer components {
+    .btn-primary {
+      @apply relative inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-b from-gold-400 to-gold-600 font-semibold text-navy-950 shadow-[0_10px_30px_-6px_rgba(201,162,75,0.45)] transition-transform duration-300 ease-[cubic-bezier(.34,1.56,.64,1)] hover:-translate-y-0.5 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-300;
+    }
+    .btn-ghost {
+      @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/15 px-5 py-2.5 text-sm font-medium text-cream-100/90 transition-[transform,color,border-color] duration-300 ease-out hover:-translate-y-0.5 hover:border-gold-400/50 hover:text-gold-300 active:translate-y-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-300;
+    }
+    .card-surface {
+      @apply rounded-3xl border border-white/5 bg-navy-700/40 backdrop-blur-sm;
+    }
+    .eyebrow {
+      @apply inline-flex items-center gap-2 rounded-full border border-gold-500/30 bg-gold-500/10 px-4 py-1.5 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-gold-300;
+    }
+    .section-divider {
+      @apply mx-auto h-px w-20 bg-gradient-to-r from-transparent via-gold-500/60 to-transparent;
+    }
+    .pill {
+      @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-cream-200/90;
+    }
+    .pill-highlight {
+      @apply inline-flex items-center gap-2 rounded-full border border-gold-300/40 bg-gradient-to-b from-gold-400 to-gold-600 px-4 py-2 text-sm font-bold text-navy-950 shadow-[0_6px_18px_-4px_rgba(201,162,75,0.55)];
+    }
+  }
+</style>
+
+<style>
+  html { scroll-behavior: smooth; }
+  body { background-color: #0A0E17; }
+  ::selection { background: #C9A24B; color: #0A0E17; }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: #0A0E17; }
+  ::-webkit-scrollbar-thumb { background: #2A3350; border-radius: 6px; }
+  ::-webkit-scrollbar-thumb:hover { background: #C9A24B; }
+
+  .noise-overlay {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none; opacity: 0.05; mix-blend-mode: overlay;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  @keyframes bounce-soft {
+    0%, 100% { transform: translateY(0); opacity: .5; }
+    50% { transform: translateY(6px); opacity: 1; }
+  }
+  .scroll-cue { animation: bounce-soft 2.2s ease-in-out infinite; }
+
+  #sticky-cta { transition: transform 300ms ease-out; }
+
+  .agenda-num {
+    font-family: "Playfair Display", serif;
+    -webkit-text-stroke: 1px rgba(201,162,75,0.5);
+    color: transparent;
+  }
+</style>
+</head>
+
+<body class="font-body text-cream-100 antialiased relative">
+  <div class="noise-overlay"></div>
+
+  <!-- HEADER -->
+  <header class="fixed inset-x-0 top-0 z-40 border-b border-white/5 bg-navy-950/60 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
+      <span class="font-display text-lg font-bold tracking-wide text-cream-100">MIND<span class="text-gold-400">ON</span></span>
+      <a href="#register" class="btn-primary px-5 py-2.5 text-sm">
+        Đăng ký
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="relative overflow-hidden bg-navy-950 pb-20 pt-32 sm:pt-40">
+    <div class="pointer-events-none absolute -top-32 left-1/2 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-gold-500/10 blur-3xl"></div>
+    <div class="relative mx-auto grid max-w-6xl grid-cols-1 gap-14 px-5 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+      <div>
+        <span class="eyebrow">Mind On · Buổi Zoom miễn phí</span>
+        <h1 class="mt-6 font-display text-5xl font-extrabold leading-[1.05] tracking-[-0.03em] text-cream-100 sm:text-6xl lg:text-7xl">TƯ DUY<br />ĐỘT PHÁ</h1>
+        <p class="mt-5 max-w-xl font-display text-xl italic text-gold-200/90 sm:text-2xl">Lãnh đạo bản thân trước khi dẫn dắt người khác</p>
+
+        <div class="mt-8 flex flex-wrap gap-3">
+          <span class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 text-gold-400"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+            19h30 – 21h30 · Thứ Ba 23/06/2026
+          </span>
+          <span class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 text-gold-400"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            Online qua Zoom
+          </span>
+          <span class="pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4 text-gold-400"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            2 – 2.5 tiếng
+          </span>
+          <span class="pill-highlight">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4"><path d="M20 6 9 17l-5-5"/></svg>
+            Miễn phí 100%
+          </span>
+        </div>
+
+        <div class="mt-10 flex flex-wrap items-center gap-4">
+          <a href="#register" class="btn-primary px-7 py-3.5 text-base">
+            Đăng ký tham gia miễn phí
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#speaker" class="btn-ghost">Speaker</a>
+        </div>
+
+        <div class="mt-10">
+          <p class="mb-3 text-xs uppercase tracking-[0.2em] text-cream-200/50">Buổi học bắt đầu trong</p>
+          <div class="grid max-w-md grid-cols-4 gap-3">
+            <div class="card-surface px-2 py-3 text-center">
+              <div id="cd-days" class="font-display text-2xl font-bold text-gold-300 sm:text-3xl">00</div>
+              <div class="mt-1 text-[10px] uppercase tracking-wider text-cream-200/50">Ngày</div>
+            </div>
+            <div class="card-surface px-2 py-3 text-center">
+              <div id="cd-hours" class="font-display text-2xl font-bold text-gold-300 sm:text-3xl">00</div>
+              <div class="mt-1 text-[10px] uppercase tracking-wider text-cream-200/50">Giờ</div>
+            </div>
+            <div class="card-surface px-2 py-3 text-center">
+              <div id="cd-mins" class="font-display text-2xl font-bold text-gold-300 sm:text-3xl">00</div>
+              <div class="mt-1 text-[10px] uppercase tracking-wider text-cream-200/50">Phút</div>
+            </div>
+            <div class="card-surface px-2 py-3 text-center">
+              <div id="cd-secs" class="font-display text-2xl font-bold text-gold-300 sm:text-3xl">00</div>
+              <div class="mt-1 text-[10px] uppercase tracking-wider text-cream-200/50">Giây</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative mx-auto w-full max-w-md lg:max-w-none">
+        <div class="pointer-events-none absolute -inset-6 rounded-[2.5rem] bg-gold-500/20 blur-3xl"></div>
+        <div class="relative rounded-[2rem] bg-gradient-to-br from-gold-500/60 via-gold-500/10 to-transparent p-[2px]">
+          <div class="relative aspect-[4/5] overflow-hidden rounded-[1.9rem]">
+            <img src="Picture/IMG_1631%20(1).jpg" alt="Đỗ Văn Cường — NLP Trainer / Master Coach" class="h-full w-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/10 to-transparent"></div>
+            <div class="absolute inset-0 bg-gold-600/10 mix-blend-multiply"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-16 flex justify-center">
+      <svg class="scroll-cue h-6 w-6 text-gold-400/70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section id="problem" class="bg-navy-900 py-20 sm:py-28">
+    <div class="mx-auto max-w-3xl px-5 sm:px-8">
+      <h2 class="font-display text-3xl font-bold tracking-[-0.01em] text-cream-100 sm:text-4xl">NẾU BẠN ĐANG ĐỌC NHỮNG DÒNG NÀY...</h2>
+      <p class="mt-6 text-lg leading-[1.7] text-cream-200/80">Bạn không thiếu nỗ lực. Bạn đọc sách, nghe podcast, học hết khóa này đến khóa khác — nhưng kết quả thì vẫn loanh quanh một chỗ.</p>
+      <p class="mt-4 text-lg leading-[1.7] text-cream-200/80">Bạn đặt ra nhiều mục tiêu, làm nhiều việc cùng lúc, nhưng cuối ngày vẫn thấy mình chưa tập trung được vào điều thực sự quan trọng.</p>
+
+      <div class="relative mt-10 overflow-hidden rounded-3xl border border-gold-500/25 bg-gradient-to-br from-gold-500/15 via-navy-700/50 to-navy-700/50 p-8 text-center shadow-[0_20px_50px_-15px_rgba(201,162,75,0.35)] sm:p-10">
+        <span class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-gold-500/15 text-gold-400">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-6 w-6"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+        </span>
+        <p class="mx-auto mt-5 max-w-2xl font-display text-2xl font-bold leading-snug text-cream-100 sm:text-3xl">Vấn đề không nằm ở việc bạn chưa đủ cố gắng. Vấn đề nằm ở <span class="text-gold-300">tư duy</span> — cách bạn đang vận hành tâm trí mình mỗi ngày.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELF CHECK -->
+  <section id="self-check" class="bg-navy-950 py-20 sm:py-28">
+    <div class="mx-auto max-w-3xl px-5 sm:px-8">
+      <h2 class="font-display text-3xl font-bold tracking-[-0.01em] text-cream-100 sm:text-4xl">BẠN CÓ THẤY MÌNH TRONG ĐÂY KHÔNG?</h2>
+
+      <ul class="mt-8 space-y-4">
+        <li class="flex items-start gap-3">
+          <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-gold-500/15 text-gold-400"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="text-lg leading-[1.7] text-cream-200/85">Bạn đa mục tiêu, làm nhiều thứ cùng lúc nhưng không tập trung được vào cái nào</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-gold-500/15 text-gold-400"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="text-lg leading-[1.7] text-cream-200/85">Bạn nỗ lực rất nhiều nhưng vẫn cảm thấy mắc kẹt, chưa bứt phá</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-gold-500/15 text-gold-400"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="text-lg leading-[1.7] text-cream-200/85">Bạn thiếu động lực và cảm hứng bền vững</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-gold-500/15 text-gold-400"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="text-lg leading-[1.7] text-cream-200/85">Bạn muốn dẫn dắt đội nhóm nhưng chưa thực sự làm chủ được chính mình</span>
+        </li>
+        <li class="flex items-start gap-3">
+          <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-gold-500/15 text-gold-400"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span class="text-lg leading-[1.7] text-cream-200/85">Bạn cần một lộ trình rõ ràng để thay đổi, thay vì loay hoay thử – sai</span>
+        </li>
+      </ul>
+
+      <div class="mt-10 rounded-2xl bg-gradient-to-br from-gold-500/15 to-transparent p-6 text-center sm:p-8">
+        <p class="font-display text-xl font-semibold text-gold-200 sm:text-2xl">Nếu bạn gật đầu với ít nhất <span class="text-gold-400">2 điều</span> trên — buổi Zoom này được thiết kế cho bạn.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section id="benefits" class="bg-navy-900 py-20 sm:py-28">
+    <div class="mx-auto max-w-6xl px-5 text-center sm:px-8">
+      <h2 class="font-display text-3xl font-bold tracking-[-0.01em] text-cream-100 sm:text-4xl lining-nums">SAU <span class="inline-block text-[1.15em]">2</span> GIỜ NÀY, BẠN MANG VỀ ĐƯỢC GÌ?</h2>
+      <div class="section-divider mt-6"></div>
+
+      <div class="mt-12 grid gap-6 sm:grid-cols-3">
+        <div class="card-surface group p-8 text-left transition-transform duration-300 ease-[cubic-bezier(.34,1.56,.64,1)] hover:-translate-y-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-9 w-9 text-gold-400"><path d="M12 2c1 3-3 4-3 8a3 3 0 0 0 6 0c0-1-.5-2-1-2.5 1 0 3 2 3 5a5 5 0 0 1-10 0c0-5 4-6 5-10.5Z"/></svg>
+          <h3 class="mt-5 font-display text-xl font-bold text-cream-100">Nguyên tắc nền tảng của thành công</h3>
+          <p class="mt-3 leading-[1.7] text-cream-200/75">Những nguyên tắc đã được kiểm chứng cho những thời đại khác nhau, những ngành nghề khác nhau.</p>
+        </div>
+        <div class="card-surface group p-8 text-left transition-transform duration-300 ease-[cubic-bezier(.34,1.56,.64,1)] hover:-translate-y-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-9 w-9 text-gold-400"><circle cx="12" cy="12" r="9"/><path d="m14.5 9.5-2 5-5 2 2-5 5-2Z"/></svg>
+          <h3 class="mt-5 font-display text-xl font-bold text-cream-100">Lộ trình thay đổi rõ ràng</h3>
+          <p class="mt-3 leading-[1.7] text-cream-200/75">Một lộ trình thay đổi bản thân rõ ràng và hiệu quả — biết bắt đầu từ đâu và đi như thế nào.</p>
+        </div>
+        <div class="card-surface group p-8 text-left transition-transform duration-300 ease-[cubic-bezier(.34,1.56,.64,1)] hover:-translate-y-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-9 w-9 text-gold-400"><path d="M3 18h18M4 18 3 8l5 4 4-7 4 7 5-4-1 10"/></svg>
+          <h3 class="mt-5 font-display text-xl font-bold text-cream-100">Tư duy lãnh đạo</h3>
+          <p class="mt-3 leading-[1.7] text-cream-200/75">Tư duy tổng quan về lãnh đạo bản thân và lãnh đạo người khác.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA -->
+  <section id="agenda" class="bg-navy-950 py-20 sm:py-28">
+    <div class="mx-auto max-w-3xl px-5 sm:px-8">
+      <h2 class="font-display text-3xl font-bold tracking-[-0.01em] text-cream-100 sm:text-4xl">NỘI DUNG BUỔI ZOOM</h2>
+
+      <div class="mt-10 divide-y divide-white/5">
+        <div class="flex items-baseline gap-5 py-5">
+          <span class="agenda-num text-3xl font-bold sm:text-4xl">01</span>
+          <p class="text-lg text-cream-200/90">Tại sao cần có tư duy thành công?</p>
+        </div>
+        <div class="flex items-baseline gap-5 py-5">
+          <span class="agenda-num text-3xl font-bold sm:text-4xl">02</span>
+          <p class="text-lg text-cream-200/90">Các cấp độ lãnh đạo</p>
+        </div>
+        <div class="flex items-baseline gap-5 py-5">
+          <span class="agenda-num text-3xl font-bold sm:text-4xl">03</span>
+          <p class="text-lg text-cream-200/90">Những nguyên tắc của thành công</p>
+        </div>
+        <div class="flex items-baseline gap-5 py-5">
+          <span class="agenda-num text-3xl font-bold sm:text-4xl">04</span>
+          <p class="text-lg text-cream-200/90">Rào cản lớn nhất của bạn?</p>
+        </div>
+        <div class="flex items-baseline gap-5 py-5">
+          <span class="agenda-num text-3xl font-bold sm:text-4xl">05</span>
+          <p class="text-lg text-cream-200/90">Hành trình phát triển cho bất kỳ ai</p>
+        </div>
+        <div class="flex items-baseline gap-5 py-5">
+          <span class="agenda-num text-3xl font-bold sm:text-4xl">06</span>
+          <p class="text-lg text-cream-200/90">Hỏi – Đáp & lộ trình tiếp theo</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GIFT -->
+  <section id="gift" class="relative overflow-hidden bg-navy-900 py-20 sm:py-28">
+    <div class="pointer-events-none absolute inset-0" style="background-image: radial-gradient(ellipse at top, rgba(201,162,75,0.18), transparent 60%);"></div>
+    <div class="relative mx-auto max-w-3xl px-5 text-center sm:px-8">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="mx-auto h-10 w-10 text-gold-400"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M3 13h18M12 9v12M12 9c-1.5-4-6-4.5-6-1.5C6 9 9 9 12 9Zm0 0c1.5-4 6-4.5 6-1.5C18 9 15 9 12 9Z"/></svg>
+      <h2 class="mt-5 font-display text-3xl font-bold tracking-[-0.01em] text-cream-100 sm:text-4xl">QUÀ TẶNG CHO NGƯỜI ĐĂNG KÝ</h2>
+      <p class="mt-4 text-cream-200/70">Dành riêng cho người đăng ký và tham dự buổi Zoom (chỉ những người tham gia đầy đủ mới có thể nhận được quà tặng này)</p>
+
+      <div class="mt-10 space-y-4 text-left">
+        <div class="card-surface flex items-start gap-4 border-gold-500/20 p-6">
+          <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-gold-500/15 text-gold-400"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <p class="text-lg leading-[1.7] text-cream-100"><span class="font-bold text-gold-300">Template Notion</span> quản lý bản thân &amp; quản lý đội nhóm sẵn sử dụng <span class="text-cream-200/70">(có video hướng dẫn kèm theo)</span></p>
+        </div>
+        <div class="card-surface flex items-start gap-4 border-gold-500/20 p-6">
+          <span class="mt-0.5 flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-gold-500/15 text-gold-400"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-3.5 w-3.5"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <p class="text-lg leading-[1.7] text-cream-100"><span class="font-bold text-gold-300">Khoá học 14 Ngày Đặt Câu Hỏi &amp; 14 Ngày Kể Chuyện</span> <span class="text-cream-200/70">(2 kỹ năng quan trọng nhất trong việc lãnh đạo bản thân và người khác)</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUDIENCE -->
+  <section id="audience" class="bg-navy-950 py-20 sm:py-28">
+    <div class="mx-auto max-w-4xl px-5 sm:px-8">
+      <h2 class="text-center font-display text-3xl font-bold tracking-[-0.01em] text-cream-100 sm:text-4xl">AI NÊN THAM GIA</h2>
+
+      <div class="mt-10 grid gap-4 sm:grid-cols-2">
+        <div class="card-surface flex items-start gap-4 p-6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 flex-shrink-0 text-gold-400"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+          <p class="leading-[1.7] text-cream-200/85">Lãnh đạo &amp; quản lý muốn làm chủ bản thân và dẫn dắt đội nhóm tốt hơn</p>
+        </div>
+        <div class="card-surface flex items-start gap-4 p-6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 flex-shrink-0 text-gold-400"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+          <p class="leading-[1.7] text-cream-200/85">Chủ doanh nghiệp / người khởi nghiệp đang tìm sự bứt phá</p>
+        </div>
+        <div class="card-surface flex items-start gap-4 p-6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 flex-shrink-0 text-gold-400"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+          <p class="leading-[1.7] text-cream-200/85">Người đi làm muốn phát triển bản thân một cách rõ ràng, có lộ trình</p>
+        </div>
+        <div class="card-surface flex items-start gap-4 p-6">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5 flex-shrink-0 text-gold-400"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+          <p class="leading-[1.7] text-cream-200/85">Bất kỳ ai đang muốn thay đổi tư duy để thay đổi kết quả</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPEAKER -->
+  <section id="speaker" class="bg-navy-900 py-20 sm:py-28">
+    <div class="mx-auto grid max-w-6xl grid-cols-1 gap-14 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:items-center">
+      <div class="relative mx-auto w-full max-w-sm">
+        <div class="pointer-events-none absolute -inset-6 rounded-[2.5rem] bg-gold-500/15 blur-3xl"></div>
+        <div class="relative rounded-[2rem] bg-gradient-to-br from-gold-500/60 via-gold-500/10 to-transparent p-[2px]">
+          <div class="aspect-[4/5] overflow-hidden rounded-[1.9rem]">
+            <img src="Picture/IMG_4378.jpg" alt="Đỗ Văn Cường" class="h-full w-full object-cover" />
+          </div>
+        </div>
+        <div class="absolute -bottom-8 -right-8 w-32 overflow-hidden rounded-2xl border-4 border-navy-900 shadow-[0_12px_30px_-6px_rgba(0,0,0,0.6)] sm:w-40">
+          <img src="Picture/IMG_9653.jpg" alt="Đỗ Văn Cường" class="aspect-square w-full object-cover" />
+        </div>
+      </div>
+
+      <div>
+        <span class="eyebrow">Diễn giả</span>
+        <h2 class="mt-5 font-display text-3xl font-bold text-cream-100 sm:text-4xl">Đỗ Văn Cường</h2>
+        <p class="mt-2 text-lg font-medium text-gold-300">NLP Trainer / Master Coach (ABNLP Certified)</p>
+        <p class="mt-5 leading-[1.7] text-cream-200/80">Hơn 7 năm huấn luyện cho hàng trăm cá nhân, quản lý cấp trung và chủ doanh nghiệp vừa và nhỏ.</p>
+
+        <p class="mt-6 text-sm uppercase tracking-[0.15em] text-cream-200/50">Founder</p>
+        <div class="mt-3 flex flex-wrap gap-2">
+          <span class="pill">Lãnh đạo giỏi, hỏi câu hay</span>
+          <span class="pill">Lò luyện</span>
+          <span class="pill">NotionX</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER -->
+  <section id="register" class="relative overflow-hidden bg-navy-950 py-20 sm:py-28 scroll-mt-24">
+    <div class="pointer-events-none absolute -bottom-32 left-1/2 h-[32rem] w-[32rem] -translate-x-1/2 rounded-full bg-gold-500/10 blur-3xl"></div>
+    <div class="relative mx-auto max-w-2xl px-5 text-center sm:px-8">
+      <h2 class="font-display text-3xl font-bold tracking-[-0.01em] text-cream-100 sm:text-4xl">ĐĂNG KÝ THAM GIA MIỄN PHÍ</h2>
+      <p class="mt-4 text-cream-200/70">Số lượng có hạn để đảm bảo chất lượng tương tác.</p>
+
+      <div class="mt-10 rounded-[1.75rem] bg-gradient-to-br from-gold-500/50 via-gold-500/10 to-transparent p-[2px]">
+        <div class="overflow-hidden rounded-[1.65rem] bg-white">
+          <iframe
+            src="https://dovancuong.notion.site/ebd//d2dc9527be6543968f4e059c6552fb53"
+            title="Form đăng ký Mind On"
+            class="h-[700px] w-full sm:h-[640px]"
+            frameborder="0"
+            loading="lazy"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <a href="https://dovancuong.notion.site/d2dc9527be6543968f4e059c6552fb53?pvs=105" target="_blank" rel="noopener" class="mt-5 inline-flex items-center gap-1.5 text-sm text-cream-200/60 transition-colors duration-200 hover:text-gold-300">
+        Form không hiển thị? Mở trong tab mới
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4"><path d="M14 5h5v5M19 5 10 14M8 5H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-2"/></svg>
+      </a>
+
+      <p class="mt-10 text-cream-200/70">Hoặc liên hệ trực tiếp:</p>
+      <a href="https://www.facebook.com/cuong.o.van.744076" target="_blank" rel="noopener" class="btn-ghost mt-3">
+        <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12Z"/></svg>
+        Facebook: Cường Đỗ Văn
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-white/5 bg-navy-950 py-8">
+    <p class="px-5 text-center text-sm text-cream-200/40">© Đỗ Văn Cường — NLP Trainer / Master Coach | ABNLP Certified</p>
+  </footer>
+
+  <!-- STICKY MOBILE CTA -->
+  <div id="sticky-cta" class="fixed inset-x-0 bottom-0 z-40 flex items-center justify-between gap-4 border-t border-gold-500/20 bg-navy-950/95 px-5 py-3 backdrop-blur-md md:hidden">
+    <span class="text-sm text-cream-200/80">Còn vài suất miễn phí</span>
+    <a href="#register" class="btn-primary px-5 py-2.5 text-sm">Đăng ký ngay</a>
+  </div>
+
+  <script>
+    // Countdown to 19h30, Thứ Ba 23/06/2026 (Asia/Ho_Chi_Minh, UTC+7)
+    var target = new Date("2026-06-23T19:30:00+07:00").getTime();
+    function pad(n) { return String(n).padStart(2, "0"); }
+    function tick() {
+      var diff = target - Date.now();
+      if (diff < 0) diff = 0;
+      var d = Math.floor(diff / 86400000);
+      var h = Math.floor((diff % 86400000) / 3600000);
+      var m = Math.floor((diff % 3600000) / 60000);
+      var s = Math.floor((diff % 60000) / 1000);
+      document.getElementById("cd-days").textContent = pad(d);
+      document.getElementById("cd-hours").textContent = pad(h);
+      document.getElementById("cd-mins").textContent = pad(m);
+      document.getElementById("cd-secs").textContent = pad(s);
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    // Hide sticky mobile CTA while the register section itself is in view
+    var bar = document.getElementById("sticky-cta");
+    var registerEl = document.getElementById("register");
+    if (bar && registerEl && "IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        bar.style.transform = entries[0].isIntersecting ? "translateY(100%)" : "translateY(0)";
+      }, { threshold: 0.15 }).observe(registerEl);
+    }
+  </script>
+</body>
+</html>
